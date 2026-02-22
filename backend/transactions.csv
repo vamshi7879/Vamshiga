@@ -1,0 +1,4 @@
+source,target,amount
+walletA,walletB,100
+walletB,walletC,50
+walletC,walletA,25
